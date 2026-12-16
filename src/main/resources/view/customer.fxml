@@ -8,7 +8,6 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-
 <AnchorPane prefHeight="527.0" prefWidth="783.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.CustomerController">
    <children>
       <Label alignment="CENTER" prefHeight="59.0" prefWidth="783.0" style="-fx-background-color: #0f0f0f;" text="Customer Form" textFill="WHITE">
@@ -16,18 +15,18 @@
             <Font name="System Bold" size="24.0" />
          </font>
       </Label>
-      <JFXTextField layoutX="34.0" layoutY="102.0" promptText="id" />
-      <JFXTextField layoutX="207.0" layoutY="102.0" promptText="name" />
-      <JFXTextField layoutX="385.0" layoutY="102.0" promptText="city" />
-      <JFXTextField layoutX="576.0" layoutY="102.0" promptText="salary" />
-      <Button layoutX="615.0" layoutY="164.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="96.0" text="Reload" />
-      <Button layoutX="494.0" layoutY="164.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="96.0" text="Add" />
-      <TableView layoutX="63.0" layoutY="226.0" prefHeight="270.0" prefWidth="670.0">
+      <JFXTextField fx:id="txtid" layoutX="34.0" layoutY="102.0" promptText="id" />
+      <JFXTextField fx:id="txtName" layoutX="207.0" layoutY="102.0" promptText="name" />
+      <JFXTextField fx:id="txtCity" layoutX="385.0" layoutY="102.0" promptText="city" />
+      <JFXTextField fx:id="txtSalary" layoutX="576.0" layoutY="102.0" promptText="salary" />
+      <Button layoutX="615.0" layoutY="164.0" mnemonicParsing="false" onAction="#btnReloadOnAction" prefHeight="26.0" prefWidth="96.0" text="Reload" />
+      <Button layoutX="494.0" layoutY="164.0" mnemonicParsing="false" onAction="#btnAddOnAction" prefHeight="26.0" prefWidth="96.0" text="Add" />
+      <TableView fx:id="tblCustomerView" layoutX="63.0" layoutY="226.0" prefHeight="270.0" prefWidth="670.0">
         <columns>
-          <TableColumn prefWidth="159.20001220703125" text="id" />
-          <TableColumn prefWidth="173.60003662109375" text="name" />
-            <TableColumn prefWidth="168.0" text="city" />
-            <TableColumn prefWidth="169.5999755859375" text="salary" />
+          <TableColumn fx:id="tblColoumnID" prefWidth="159.20001220703125" text="id" />
+          <TableColumn fx:id="tblColName" prefWidth="173.60003662109375" text="name" />
+            <TableColumn fx:id="tblColCity" prefWidth="168.0" text="city" />
+            <TableColumn fx:id="tblColSalary" prefWidth="169.5999755859375" text="salary" />
         </columns>
       </TableView>
    </children>
